@@ -1,0 +1,170 @@
+[
+  {
+    "id": "copilot",
+    "name": "Microsoft Copilot",
+    "bytes": 29434,
+    "uriLen": 41841
+  },
+  {
+    "id": "sakana",
+    "name": "Sakana AI",
+    "bytes": 29610,
+    "uriLen": 42315
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek Chat",
+    "bytes": 29981,
+    "uriLen": 42748
+  },
+  {
+    "id": "stepfun",
+    "name": "StepFun",
+    "bytes": 30705,
+    "uriLen": 43600
+  },
+  {
+    "id": "poe",
+    "name": "Poe",
+    "bytes": 30880,
+    "uriLen": 43687
+  },
+  {
+    "id": "m365",
+    "name": "M365 Copilot",
+    "bytes": 30983,
+    "uriLen": 44028
+  },
+  {
+    "id": "zai",
+    "name": "Z.ai",
+    "bytes": 31018,
+    "uriLen": 44241
+  },
+  {
+    "id": "monica",
+    "name": "Monica",
+    "bytes": 31122,
+    "uriLen": 44253
+  },
+  {
+    "id": "ima",
+    "name": "腾讯 ima 知识库",
+    "bytes": 31301,
+    "uriLen": 44564
+  },
+  {
+    "id": "duck",
+    "name": "DuckDuckGo AI Chat",
+    "bytes": 31497,
+    "uriLen": 44808
+  },
+  {
+    "id": "stepfunchat",
+    "name": "StepFun Chat",
+    "bytes": 31670,
+    "uriLen": 44917
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI ChatGPT",
+    "bytes": 31913,
+    "uriLen": 45218
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral Le Chat",
+    "bytes": 32264,
+    "uriLen": 45781
+  },
+  {
+    "id": "grokcom",
+    "name": "Grok",
+    "bytes": 32280,
+    "uriLen": 45719
+  },
+  {
+    "id": "hunyuan",
+    "name": "腾讯混元",
+    "bytes": 32401,
+    "uriLen": 46242
+  },
+  {
+    "id": "aistudio",
+    "name": "Google AI Studio",
+    "bytes": 32633,
+    "uriLen": 46612
+  },
+  {
+    "id": "kimi",
+    "name": "Kimi",
+    "bytes": 33023,
+    "uriLen": 46900
+  },
+  {
+    "id": "gemini",
+    "name": "Google Gemini",
+    "bytes": 33479,
+    "uriLen": 48128
+  },
+  {
+    "id": "pplx",
+    "name": "Perplexity",
+    "bytes": 33685,
+    "uriLen": 47616
+  },
+  {
+    "id": "yuanbao",
+    "name": "腾讯元宝",
+    "bytes": 34243,
+    "uriLen": 48684
+  },
+  {
+    "id": "arena",
+    "name": "Arena AI",
+    "bytes": 34893,
+    "uriLen": 49812
+  },
+  {
+    "id": "doubao",
+    "name": "豆包",
+    "bytes": 35630,
+    "uriLen": 50113
+  },
+  {
+    "id": "chatglm",
+    "name": "ChatGLM",
+    "bytes": 35787,
+    "uriLen": 51516
+  },
+  {
+    "id": "qwen",
+    "name": "通义千问",
+    "bytes": 35846,
+    "uriLen": 50845
+  },
+  {
+    "id": "minimax",
+    "name": "MiniMax",
+    "bytes": 37120,
+    "uriLen": 53211
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "bytes": 37345,
+    "uriLen": 53226
+  },
+  {
+    "id": "qianwen",
+    "name": "千问",
+    "bytes": 38143,
+    "uriLen": 54116
+  },
+  {
+    "id": "gaim",
+    "name": "Google AI Mode",
+    "bytes": 47975,
+    "uriLen": 69386
+  }
+]
